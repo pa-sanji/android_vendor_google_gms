@@ -112,8 +112,6 @@ PRODUCT_PACKAGES += \
     Photos \
     SpeechServicesByGoogle \
     TrichromeLibrary64 \
-    WebViewGoogle64 \
-    YouTube \
     talkback \
     AndroidAutoStub \
     ConfigUpdater \
